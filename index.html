@@ -106,6 +106,17 @@ textarea{background:var(--surface);border:1px solid var(--ln);border-radius:17px
 .j-stage .ct[data-complete=true]:after{content:"Hitungan lengkap"}
 @media(max-width:420px){.j-banner{padding:17px}.j-action button{padding:10px 8px;font-size:13px}.j-step{gap:9px}.j-wake{align-items:flex-start}.j-stage .ct:after{font-size:10px}}
 
+
+/* V5 companion */
+.v5-panel{margin:0 0 22px}.v5-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.v5-tile{border:1px solid var(--ln);background:var(--surface);border-radius:15px;text-align:left;min-height:91px;padding:12px;display:flex;flex-direction:column;gap:5px}.v5-tile svg{width:23px;height:23px;color:var(--ac)}.v5-tile strong{font-size:14px}.v5-tile small{color:var(--mu);font-size:11px}
+.v5-select{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}.v5-select button{flex:1;min-height:45px;padding:8px;border:1px solid var(--ln);background:var(--surface);border-radius:12px;font-size:14px;font-weight:650}.v5-select button[aria-pressed=true]{background:#087759;color:#fff;border-color:#087759}
+.v5-date{width:100%;border:1px solid var(--ln);background:var(--surface);color:var(--fg);border-radius:12px;min-height:46px;padding:10px;font-size:16px}
+.v5-time{display:flex;justify-content:space-between;align-items:center;padding:13px 15px;border:1px solid var(--ln);border-radius:12px;background:var(--surface);margin:7px 0;font-size:15px}.v5-time strong{font-size:20px;font-variant-numeric:tabular-nums}.v5-time.next{border:2px solid var(--ac);background:var(--so)}
+.v5-fav{border:1px solid var(--ln);border-radius:12px;min-height:43px;padding:9px 13px;color:var(--ac);background:var(--surface);font-size:13px;font-weight:650;margin:8px 0 14px}.v5-fav[aria-pressed=true]{background:var(--so)}
+.v5-phrase{padding:15px;border:1px solid var(--ln);background:var(--surface);border-radius:15px;margin:9px 0}.v5-phrase .ar{font-size:calc(var(--as,28px));line-height:1.8}.v5-phrase strong{display:block;font-size:14px}.v5-phrase p{margin:6px 0}.v5-phrase .lt{font-size:14px}.v5-emergency{border:2px solid #b18a46;border-radius:18px;padding:16px;margin:12px 0;background:var(--surface)}.v5-emergency h3{margin:0 0 12px}.v5-emergency .ar{font-size:27px;line-height:1.8}.v5-emergency dl{margin:14px 0}.v5-emergency dt{font-size:12px;color:var(--mu);font-weight:650}.v5-emergency dd{font-size:18px;font-weight:650;margin:4px 0 12px;overflow-wrap:anywhere;white-space:pre-wrap}.v5-emergency .v5-phone{direction:ltr;font-variant-numeric:tabular-nums}.v5-empty{padding:20px;text-align:center;color:var(--mu);border:1px dashed var(--ln);border-radius:14px}
+[hidden]{display:none!important}
+
 </style></head><body>
 <header><button id="hm" aria-label="Kembali ke daftar isi">‹ Isi</button><div id="ht"></div><button id="sm" aria-label="Perkecil teks Arab">A−</button><button id="lg" aria-label="Perbesar teks Arab">A+</button><button id="th"></button></header>
 <main id="m"></main><nav id="nv"><button id="pv">Sebelumnya</button><button id="nx" class="p">Berikutnya</button></nav>
@@ -153,7 +164,7 @@ const emIcons={
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>'
 };
 function emIcon(n){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(emIcons[n]||emIcons.book)+'</svg>'}
-const emGroup={'Umrah praktis':'kaaba','Ringkasan salat':'mosque','Umrah':'kaaba','Ihram':'star','Masjidil Haram':'mosque','Tawaf':'circle','Sa’i':'walk','Tahallul':'star','Madinah':'mosque','Doa perjalanan':'travel','Salat':'mosque','Setelah salat':'book','Amalan sunah':'star','Doa harian':'heart','Doa pilihan':'heart','Catatan':'note'};
+const emGroup={'Perlengkapan umrah':'travel','Umrah praktis':'kaaba','Ringkasan salat':'mosque','Umrah':'kaaba','Ihram':'star','Masjidil Haram':'mosque','Tawaf':'circle','Sa’i':'walk','Tahallul':'star','Madinah':'mosque','Doa perjalanan':'travel','Salat':'mosque','Setelah salat':'book','Amalan sunah':'star','Doa harian':'heart','Doa pilihan':'heart','Catatan':'note'};
 const originalList=list;
 list=function(q){
  const tmpl=document.createElement('template');tmpl.innerHTML=originalList(q);
@@ -187,7 +198,7 @@ show=function(i,push){
   wrap.after(quick);
   const label=document.createElement('div');label.className='section-title';label.innerHTML='<h2 id="emListTitle">Daftar panduan</h2><small>'+P.length+' topik</small>'; $('ls').before(label);
   q.addEventListener('input',()=>{const searching=!!q.value.trim();quick.hidden=searching;label.querySelector('h2').textContent=searching?'Hasil pencarian':'Daftar panduan';label.querySelector('small').textContent=searching?$('ls').querySelectorAll('.it').length+' hasil':P.length+' topik'});
-  const footer=document.createElement('footer');footer.className='site-footer';footer.textContent='Panduan Ibadah · Teman ibadah Anda';m.append(footer);
+  const footer=document.createElement('footer');footer.className='site-footer';footer.textContent='Panduan Ibadah · Umrah Companion V5';m.append(footer);
  }else{
   const k=document.createElement('div');k.className='detail-kicker';k.innerHTML='<span class="group-icon">'+emIcon(emGroup[P[i].g])+'</span><span>'+P[i].g+'</span>';m.prepend(k);
  }
@@ -196,7 +207,7 @@ show=function(i,push){
 
 // Navigation by module; all 36 original topics remain searchable.
 const modules=[
- {id:'umrah',title:'Panduan Umrah',short:'Umrah',desc:'Ihram, tawaf, sa’i, dan tahallul',icon:'kaaba',groups:['Umrah praktis','Umrah','Ihram','Masjidil Haram','Tawaf','Sa’i','Tahallul','Madinah']},
+ {id:'umrah',title:'Panduan Umrah',short:'Umrah',desc:'Ihram, tawaf, sa’i, dan tahallul',icon:'kaaba',groups:['Perlengkapan umrah','Umrah praktis','Umrah','Ihram','Masjidil Haram','Tawaf','Sa’i','Tahallul','Madinah']},
  {id:'salat',title:'Panduan Salat',short:'Salat',desc:'Niat, jamak, qasar, dan salat sunah',icon:'mosque',groups:['Ringkasan salat','Salat']},
  {id:'doa',title:'Kumpulan Doa',short:'Doa',desc:'Doa perjalanan, harian, dan pilihan',icon:'heart',groups:['Doa perjalanan','Doa harian','Doa pilihan']},
  {id:'zikir',title:'Zikir & Wirid',short:'Zikir & Wirid',desc:'Zikir dan doa setelah salat',icon:'book',groups:['Setelah salat']},
@@ -354,6 +365,118 @@ $('m').addEventListener('change',e=>{if(e.target.matches('[data-jcheck]')){const
 $('m').addEventListener('input',e=>{if(e.target.matches('[data-jcontact]')){const o=get('journey.contacts',{})||{};o[e.target.dataset.jcontact]=e.target.value;set('journey.contacts',o)}});
 const jList=list;
 list=function(q){const t=document.createElement('template');t.innerHTML=jList(q);const card=Array.from(t.content.querySelectorAll('.group-card')).find(x=>x.querySelector('.gh')?.textContent.includes('Umrah praktis'));if(card)t.content.prepend(card);return t.innerHTML};
+
+
+// V5 companion tools; no network calls for these features.
+const v5start=P.length;
+const v5names=['Jadwal salat Makkah & Madinah','Kartu darurat Arab–Indonesia','Kamus Arab praktis','Favorit doa'];
+P.push({g:'Perlengkapan umrah',t:v5names[0],b:'<div id="v5prayer"></div>'},{g:'Perlengkapan umrah',t:v5names[1],b:'<div id="v5emergency"></div>'},{g:'Perlengkapan umrah',t:v5names[2],b:'<div id="v5dictionary"></div>'},{g:'Perlengkapan umrah',t:v5names[3],b:'<div id="v5favorites"></div>'});
+const v5cities={makkah:{name:'Makkah',lat:21.4225,lon:39.8262},madinah:{name:'Madinah',lat:24.4672,lon:39.6111}};
+const v5min='2026-12-27',v5max='2027-01-31';
+function v5SaudiDate(){const d=new Date(Date.now()+3*3600000);return d.toISOString().slice(0,10)}
+function v5SaudiMinutes(){const d=new Date(Date.now()+3*3600000);return d.getUTCHours()*60+d.getUTCMinutes()}
+function v5Calc(date,city){
+ const dt=new Date(date+'T12:00:00Z');if(!Number.isFinite(dt.getTime())||!v5cities[city]||date<v5min||date>v5max)return null;
+ const y=dt.getUTCFullYear(),doy=Math.floor((Date.UTC(y,dt.getUTCMonth(),dt.getUTCDate())-Date.UTC(y,0,1))/86400000)+1;
+ const rad=Math.PI/180,{lat,lon}=v5cities[city];
+ // NOAA solar position approximation; Umm al-Qura parameters, standard Asr; no Ramadan in this window.
+ const g=2*Math.PI/(new Date(Date.UTC(y,1,29)).getUTCMonth()===1?366:365)*(doy-1);
+ const eq=229.18*(0.000075+0.001868*Math.cos(g)-0.032077*Math.sin(g)-0.014615*Math.cos(2*g)-0.040849*Math.sin(2*g));
+ const dec=0.006918-0.399912*Math.cos(g)+0.070257*Math.sin(g)-0.006758*Math.cos(2*g)+0.000907*Math.sin(2*g)-0.002697*Math.cos(3*g)+0.00148*Math.sin(3*g);
+ const noon=720-4*lon-eq+180,L=lat*rad;
+ function arc(alt){return Math.acos(Math.max(-1,Math.min(1,(Math.sin(alt*rad)-Math.sin(L)*Math.sin(dec))/(Math.cos(L)*Math.cos(dec)))))/rad*4}
+ const asrAlt=Math.atan(1/(1+Math.tan(Math.abs(L-dec))))/rad;
+ const mag=Math.round(noon+arc(-.833));
+ return [Math.round(noon-arc(-18.5)),Math.round(noon-arc(-.833)),Math.round(noon),Math.round(noon+arc(asrAlt)),mag,mag+90];
+}
+function v5Clock(v){return String(Math.floor(v/60)%24).padStart(2,'0')+':'+String(v%60).padStart(2,'0')}
+function v5Prayer(){
+ const root=$('v5prayer');if(!root)return;
+ const today=v5SaudiDate(),city=get('v5.city','makkah')==='madinah'?'madinah':'makkah';
+ const old=$('v5date')?.value||get('v5.date',today);const date=old>=v5min&&old<=v5max?old:(today>=v5min&&today<=v5max?today:v5min);
+ root.innerHTML='<div class="j-banner"><small>WAKTU ARAB SAUDI · UTC+3</small><h3>Jadwal salat</h3><p style="color:#d8f2e5;font-size:13px">Perkiraan offline, 27 Desember 2026 – 31 Januari 2027.</p></div><div class="v5-select"><button data-v5city="makkah" aria-pressed="'+(city==='makkah')+'">Makkah</button><button data-v5city="madinah" aria-pressed="'+(city==='madinah')+'">Madinah</button></div><label for="v5date">Tanggal setempat</label><input type="date" class="v5-date" id="v5date" min="'+v5min+'" max="'+v5max+'" value="'+date+'"><button class="j-secondary" style="margin-top:8px" data-v5today>Hari ini</button><div id="v5times"></div><p class="n j-links">Perhitungan posisi matahari dengan parameter Umm al-Qura: Subuh 18,5°, Asar standar, Isya 90 menit setelah Magrib. Ini perkiraan awal waktu salat, bukan jadwal azan atau ikamah resmi masjid. Cocokkan dengan azan dan pengumuman setempat; jangan digunakan di luar periode ini. Referensi: <a href="https://ummulqura.org.sa/en" target="_blank" rel="noopener">Kalender Umm al-Qura</a>.</p>';
+ v5PrayerTimes();
+}
+function v5PrayerTimes(){
+ const el=$('v5times'),date=$('v5date')?.value,city=get('v5.city','makkah')==='madinah'?'madinah':'makkah';if(!el)return;
+ const times=v5Calc(date,city),today=v5SaudiDate(),now=v5SaudiMinutes();
+ if(!times){el.textContent='Jadwal tidak tersedia untuk tanggal ini.';return}
+ const names=['Subuh','Terbit matahari','Zuhur','Asar','Magrib','Isya'];const next=date===today?times.findIndex((v,i)=>i!==1&&v>now):-1;
+ el.innerHTML='<h3>'+v5cities[city].name+'</h3>'+times.map((v,i)=>'<div class="v5-time '+(i===next?'next':'')+'"><span>'+names[i]+(i===next?' · berikutnya':'')+'</span><strong>'+v5Clock(v)+'</strong></div>').join('')+(date===today&&next<0?'<p class=n>Waktu berikutnya: Subuh esok hari.</p>':'');
+}
+const v5phrases=[
+ ['Darurat','Tolong bantu saya.','مِنْ فَضْلِكَ سَاعِدْنِي','Min fadhlika, saa‘idnii.'],
+ ['Darurat','Saya tersesat.','أَنَا تَائِهٌ / أَنَا تَائِهَةٌ','Anaa taa-ih / anaa taa-ihah (perempuan).'],
+ ['Darurat','Saya jamaah umrah dari Indonesia.','أَنَا مُعْتَمِرٌ مِنْ إِنْدُونِيسِيَا / أَنَا مُعْتَمِرَةٌ مِنْ إِنْدُونِيسِيَا','Anaa mu‘tamir min Induuniisiyaa / anaa mu‘tamirah min Induuniisiyaa.'],
+ ['Darurat','Tolong hubungi pembimbing rombongan saya.','مِنْ فَضْلِكَ اتَّصِلْ بِمُرْشِدِ مَجْمُوعَتِي','Min fadhlika, ittashil bi-mursyidi majmuu‘atii.'],
+ ['Darurat','Saya tidak bisa menemukan hotel.','لَا أَسْتَطِيعُ الْعُثُورَ عَلَى فُنْدُقِي','Laa astathii‘ul ‘utsuura ‘alaa funduqii.'],
+ ['Darurat','Tolong panggil ambulans.','مِنْ فَضْلِكَ اتَّصِلْ بِالْإِسْعَافِ','Min fadhlika, ittashil bil-is‘aaf.'],
+ ['Darurat','Saya membutuhkan dokter.','أَحْتَاجُ إِلَى طَبِيبٍ','Ahtaaju ilaa thabiib.'],
+ ['Darurat','Saya kehilangan pasangan saya.','لَا أَجِدُ زَوْجِي / لَا أَجِدُ زَوْجَتِي','Laa ajidu zaujii (suami) / laa ajidu zaujatii (istri).'],
+ ['Masjid','Di mana Masjidil Haram?','أَيْنَ الْمَسْجِدُ الْحَرَامُ؟','Ainal masjidul haraam?'],
+ ['Masjid','Di mana Masjid Nabawi?','أَيْنَ الْمَسْجِدُ النَّبَوِيُّ؟','Ainal masjidun nabawiyy?'],
+ ['Masjid','Di mana tempat wudu?','أَيْنَ مَكَانُ الْوُضُوءِ؟','Aina makaanul wudhuu?'],
+ ['Masjid','Di mana pintu keluar?','أَيْنَ الْمَخْرَجُ؟','Ainal makhraj?'],
+ ['Masjid','Di mana tempat salat perempuan?','أَيْنَ مُصَلَّى النِّسَاءِ؟','Aina mushallan nisaa?'],
+ ['Masjid','Di mana tempat sa’i?','أَيْنَ الْمَسْعَى؟','Ainal mas‘aa?'],
+ ['Perjalanan','Di mana hotel ini?','أَيْنَ هَذَا الْفُنْدُقُ؟','Aina haadzal funduq?'],
+ ['Perjalanan','Tolong antar saya ke alamat ini.','مِنْ فَضْلِكَ خُذْنِي إِلَى هَذَا الْعُنْوَانِ','Min fadhlika khudznii ilaa haadzal ‘unwaan.'],
+ ['Perjalanan','Berapa tarifnya?','كَمِ الْأُجْرَةُ؟','Kamil ujrah?'],
+ ['Perjalanan','Di mana halte bus?','أَيْنَ مَحَطَّةُ الْحَافِلَاتِ؟','Aina mahaththatul haafilaat?'],
+ ['Harian','Terima kasih.','شُكْرًا','Syukran.'],
+ ['Harian','Permisi / maaf.','عَفْوًا','‘Afwan.'],
+ ['Harian','Saya tidak memahami bahasa Arab.','لَا أَفْهَمُ الْعَرَبِيَّةَ','Laa afhamul ‘arabiyyah.'],
+ ['Harian','Apakah Anda bisa berbahasa Inggris?','هَلْ تَتَكَلَّمُ الْإِنْجِلِيزِيَّةَ؟','Hal tatakallamul ingliiziyyah?'],
+ ['Harian','Di mana toilet?','أَيْنَ دَوْرَةُ الْمِيَاهِ؟','Aina dauratul miyaah?'],
+ ['Harian','Saya ingin air minum.','أُرِيدُ مَاءً لِلشُّرْبِ','Uriidu maa-an lisy-syurb.'],
+ ['Harian','Berapa harganya?','بِكَمْ هَذَا؟','Bikam haadza?'],
+ ['Harian','Tidak pedas, tolong.','بِدُونِ فِلْفِلٍ حَارٍّ مِنْ فَضْلِكَ','Biduuni filfilin haarrin min fadhlik.']
+];
+function v5Dictionary(){
+ const root=$('v5dictionary');if(!root)return;
+ root.innerHTML='<p class=n>Ketuk dan tunjukkan tulisan Arab kepada petugas. Latin hanya panduan pelafalan. Ungkapan sopan ditulis terutama untuk lawan bicara laki-laki.</p><input id="v5word" type="search" class="v5-date" placeholder="Cari: hotel, dokter, toilet..." aria-label="Cari frasa"><div class="v5-select" id="v5filters">'+['Semua','Darurat','Masjid','Perjalanan','Harian'].map((c,i)=>'<button data-v5filter="'+c+'" aria-pressed="'+(i===0)+'">'+c+'</button>').join('')+'</div><div id="v5words"></div>';v5WordList();
+}
+function v5WordList(){
+ const el=$('v5words');if(!el)return;const q=$('v5word').value.toLowerCase().trim(),cat=$('v5filters').querySelector('[aria-pressed=true]')?.dataset.v5filter||'Semua';
+ const rows=v5phrases.filter(x=>(cat==='Semua'||cat===x[0])&&x.join(' ').toLowerCase().includes(q));
+ el.innerHTML=rows.length?rows.map(([c,id,ar,lt])=>'<div class="v5-phrase"><strong>'+id+'</strong><p class="ar" dir="rtl" lang="ar">'+ar+'</p><p class="lt">'+lt+'</p></div>').join(''):'<div class="v5-empty">Tidak ada hasil.</div>';
+}
+function v5Emergency(){
+ const root=$('v5emergency');if(!root)return;const v=get('journey.contacts',{})||{},city=get('v5.emergencyCity','makkah')==='madinah'?'madinah':'makkah';
+ root.innerHTML='<p class=n>Tunjukkan kartu ini kepada petugas resmi jika terpisah dari rombongan. Isi alamat hotel dan kontak terlebih dahulu.</p><div class="v5-select"><button data-v5emcity="makkah" aria-pressed="'+(city==='makkah')+'">Makkah</button><button data-v5emcity="madinah" aria-pressed="'+(city==='madinah')+'">Madinah</button></div><div class="v5-emergency"><h3>بطاقة مساعدة · Kartu bantuan</h3><p class="ar" dir="rtl" lang="ar">أَنَا مِنْ إِنْدُونِيسِيَا. لَا أَتَكَلَّمُ الْعَرَبِيَّةَ. مِنْ فَضْلِكَ سَاعِدْنِي فِي الْوُصُولِ إِلَى فُنْدُقِي وَاتَّصِلْ بِمُرْشِدِ مَجْمُوعَتِي.</p><p class=n>Saya dari Indonesia, tidak bisa berbahasa Arab. Tolong bantu saya menuju hotel dan hubungi pembimbing rombongan.</p><dl id="v5details"></dl></div><button class="it j-secondary" data-i="'+(jstart+3)+'">Isi / edit hotel dan kontak ›</button><p class=n>Data berasal dari menu Hotel dan kontak rombongan. Kartu dapat ditampilkan offline, tetapi panggilan telepon memerlukan jaringan. Bawa juga kartu hotel fisik.</p>';
+ const dl=$('v5details'),key=city==='makkah'?'M':'D';
+ for(const [label,k] of [['اسم الفندق · Nama hotel','hotel'+key],['عنوان الفندق · Alamat / titik temu','addr'+key],['اسم المرشد · Pembimbing','guide'],['رقم المرشد · Nomor pembimbing','phone'],['رقم المرافق · Nomor pendamping','partner']]){
+ const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=typeof v[k]==='string'&&v[k].trim()?v[k]:'Belum diisi';if(k==='phone'||k==='partner')dd.className='v5-phone';dl.append(dt,dd);
+ }
+}
+function v5FavIds(){const v=get('v5.favorites',[]);return Array.isArray(v)?[...new Set(v.filter(i=>Number.isInteger(i)&&i>=0&&i<v5start&&P[i]))]:[]}
+function v5FavButton(i){const b=document.createElement('button');b.type='button';b.className='v5-fav';b.dataset.v5favorite=i;const on=v5FavIds().includes(i);b.setAttribute('aria-pressed',String(on));b.textContent=on?'★ Tersimpan di favorit':'☆ Simpan ke favorit';return b}
+function v5Favorites(){
+ const el=$('v5favorites');if(!el)return;const ids=v5FavIds();el.innerHTML='<p class=n>Buka halaman bacaan atau panduan, lalu ketuk tombol “Simpan ke favorit”. Favorit disimpan pada perangkat ini.</p>';
+ if(!ids.length){el.innerHTML+='<div class="v5-empty">Belum ada favorit.</div>';return}
+ ids.forEach(i=>{const b=document.createElement('button');b.type='button';b.className='it j-step';b.dataset.i=i;const span=document.createElement('span');span.textContent=P[i].t;const small=document.createElement('small');small.textContent=P[i].g;span.append(small);b.append(span);const row=document.createElement('div');row.append(b,v5FavButton(i));el.append(row)});
+}
+const v5PrevShow=show;
+show=function(i,push){
+ v5PrevShow(i,push);
+ if(i<0&&(!activeModule||activeModule.id==='umrah')){
+ const root=document.createElement('section');root.id='v5panel';root.className='v5-panel';root.innerHTML='<div class="section-title"><h2>Teman perjalanan</h2><small>Offline</small></div><div class="v5-grid"></div>';
+ [['Jadwal salat','Makkah & Madinah','mosque'],['Kartu darurat','Arab – Indonesia','note'],['Kamus Arab','26 frasa praktis','book'],['Favorit doa','Akses bacaan cepat','heart']].forEach((x,k)=>{const b=document.createElement('button');b.type='button';b.className='it v5-tile';b.dataset.i=v5start+k;b.innerHTML=emIcon(x[2])+'<strong>'+x[0]+'</strong><small>'+x[1]+'</small>';root.querySelector('.v5-grid').append(b)});
+ const launch=$('journeyLaunch');if(launch)launch.after(root);else $('q').parentElement.after(root);$('q').addEventListener('input',()=>{root.hidden=!!$('q').value.trim()});
+ }
+ if(i>=0&&i<v5start&&i!==jstart&&i!==jstart+2&&i!==jstart+3&&i!==35){const h=$('m').querySelector('h2');if(h)h.after(v5FavButton(i))}
+ if(i===v5start)v5Prayer();if(i===v5start+1)v5Emergency();if(i===v5start+2)v5Dictionary();if(i===v5start+3)v5Favorites();
+};
+$('m').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.v5city){set('v5.city',b.dataset.v5city);v5Prayer()}
+ if(b.hasAttribute('data-v5today')){const d=v5SaudiDate();if(d>=v5min&&d<=v5max){$('v5date').value=d;set('v5.date',d);v5PrayerTimes()}else alert('Jadwal hari ini berada di luar periode offline.')}
+ if(b.dataset.v5emcity){set('v5.emergencyCity',b.dataset.v5emcity);v5Emergency()}
+ if(b.dataset.v5filter){$('v5filters').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));v5WordList()}
+ if(b.hasAttribute('data-v5favorite')){const i=+b.dataset.v5favorite,ids=v5FavIds();set('v5.favorites',ids.includes(i)?ids.filter(x=>x!==i):[...ids,i]);if(cur===v5start+3)v5Favorites();else b.replaceWith(v5FavButton(i))}
+});
+$('m').addEventListener('change',e=>{if(e.target.id==='v5date'){set('v5.date',e.target.value);v5PrayerTimes()}});
+$('m').addEventListener('input',e=>{if(e.target.id==='v5word')v5WordList()});
+setInterval(()=>{if(cur===v5start)v5PrayerTimes()},30000);
 
 size(0);let dk=false;try{dk=matchMedia('(prefers-color-scheme:dark)').matches}catch(e){}theme(get('t',dk?'dark':'light'));
 try{history.replaceState({i:-1,cat:null},'')}catch(e){}show(-1);
