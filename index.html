@@ -90,6 +90,22 @@ textarea{background:var(--surface);border:1px solid var(--ln);border-radius:17px
 .daily-latin{font-size:15px;line-height:1.6;color:var(--fg);margin:8px 0}
 .daily-row details{border-top:1px solid var(--ln);margin-top:7px;padding-top:4px}.daily-row summary{cursor:pointer;color:var(--ac);font-size:12px;font-weight:650;min-height:34px;padding:6px 0}.daily-row .ar{padding:10px 0 0;margin-bottom:6px}.daily-row .at{padding:5px 0 8px}
 
+
+/* Modern Emerald V4 – Umrah Journey */
+.journey-launch{display:flex;align-items:center;gap:14px;text-align:left;padding:17px 18px;border-radius:20px;color:#fff;background:linear-gradient(125deg,#073e30,#0b8966);width:100%;margin:0 0 20px;box-shadow:0 8px 26px #073e3026}
+.journey-launch svg{width:34px;height:34px;flex:none;color:#e8cc8d}.journey-launch strong{font-size:18px;display:block;letter-spacing:-.02em}.journey-launch small{display:block;color:#dbf4e6;font-size:12px}.journey-launch .j-arrow{margin-left:auto;font-size:24px;color:#e8cc8d}
+.journey-shell{margin-top:12px}.j-banner{background:linear-gradient(135deg,#073e30,#087759);color:white;padding:20px;border-radius:22px;margin:0 0 16px;box-shadow:var(--shadow)}
+.j-banner small{color:#e9cd8b;font-weight:700;letter-spacing:.12em;font-size:10px}.j-banner h3{font-size:24px;color:white;margin:6px 0 8px}.j-progress{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#e2f3e9;margin-top:14px}.j-bar{height:8px;border-radius:9px;background:#ffffff32;overflow:hidden;margin:8px 0 0}.j-bar span{display:block;height:100%;background:#ebce89;border-radius:9px;transition:width .2s}
+.j-steps{display:grid;gap:8px;margin:12px 0 18px}.j-step{width:100%;min-height:63px;display:flex;align-items:center;text-align:left;gap:12px;padding:10px 13px;border:1px solid var(--ln);border-radius:15px;background:var(--surface)}.j-step[aria-current=step]{border:2px solid var(--ac);background:var(--so)}.j-step .j-num{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;background:var(--so);color:var(--ac);font-weight:750;flex:none}.j-step[aria-current=step] .j-num,.j-step.done .j-num{background:#087759;color:#fff}.j-step strong{display:block;font-size:14px}.j-step small{font-size:11px;color:var(--mu);display:block}.j-step .j-chev{margin-left:auto;color:var(--ac);font-size:19px}.j-stage{padding-top:8px;scroll-margin-top:80px}.j-stage>h3{font-size:22px;margin:10px 0}.j-stage .d{padding:14px 16px;margin:10px 0}.j-stage .daily-row{margin:9px 0}.j-stage .daily-controls{margin:12px 0}
+.j-action{display:flex;gap:9px;margin:18px 0}.j-action button,.j-secondary,.j-control{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--ln);background:var(--surface);font-size:14px;color:var(--ac);font-weight:650}.j-action button{flex:1}.j-action .j-primary{background:#087759;color:white;border-color:#087759}.j-action button:disabled{opacity:.4}.j-check{display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--ln);border-radius:12px;padding:12px;margin:7px 0;font-size:14px}.j-check input{width:21px;height:21px;accent-color:#087759;flex:none}.j-check:has(input:checked){background:var(--so)}.j-check:has(input:checked) span{text-decoration:line-through;color:var(--mu)}
+.j-map{background:var(--surface);border:1px solid var(--ln);border-radius:18px;padding:12px;margin:14px 0;color:var(--fg)}.j-map svg{display:block;width:100%;max-width:420px;margin:auto;height:auto}.j-map figcaption{font-size:12px;color:var(--mu);text-align:center;padding:7px}.j-tip{border-left:3px solid var(--gold);padding:12px 15px;background:var(--so);border-radius:0 12px 12px 0;color:var(--fg);margin:12px 0;font-size:14px}
+.j-faq{border:1px solid var(--ln);border-radius:15px;padding:12px 15px;background:var(--surface);margin:9px 0}.j-faq summary{font-size:15px;font-weight:700;color:var(--ac);cursor:pointer;padding:4px 0}.j-faq p{font-size:14px;margin:9px 0;line-height:1.65}
+.j-form label{display:block;font-weight:650;font-size:13px;margin:13px 0 5px}.j-form input,.j-form textarea{display:block;width:100%;min-height:48px;border:1px solid var(--ln);border-radius:12px;padding:10px 12px;background:var(--surface);font-size:15px;color:var(--fg)}.j-form textarea{min-height:100px}.j-form a{color:var(--ac);font-weight:650;overflow-wrap:anywhere}.j-links a{color:var(--ac);overflow-wrap:anywhere}
+.j-wake{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:13px 0;font-size:13px;color:var(--mu)}.j-wake button{flex:none}.j-reset{margin:8px 0;font-size:12px;color:var(--mu);text-decoration:underline;padding:10px}
+.j-stage .ct{min-height:270px}.j-stage .ct:after{content:"Ketuk hanya setelah menyelesaikan satu putaran/perjalanan"}
+.j-stage .ct[data-complete=true]:after{content:"Hitungan lengkap"}
+@media(max-width:420px){.j-banner{padding:17px}.j-action button{padding:10px 8px;font-size:13px}.j-step{gap:9px}.j-wake{align-items:flex-start}.j-stage .ct:after{font-size:10px}}
+
 </style></head><body>
 <header><button id="hm" aria-label="Kembali ke daftar isi">‹ Isi</button><div id="ht"></div><button id="sm" aria-label="Perkecil teks Arab">A−</button><button id="lg" aria-label="Perbesar teks Arab">A+</button><button id="th"></button></header>
 <main id="m"></main><nav id="nv"><button id="pv">Sebelumnya</button><button id="nx" class="p">Berikutnya</button></nav>
@@ -110,7 +126,7 @@ function counter(el){const k=el.dataset.c;let lock=0;
   if(v>=7)s=k==='tawaf'?'Tawaf selesai':'Sa’i selesai di Marwah';
   else s='Sekarang '+w+' '+(v+1)+(k==='sai'?(v%2?': Marwah → Shafa':': Shafa → Marwah'):'');
   el.innerHTML='<button class=ct aria-live=polite><b>'+v+'</b><span>dari 7 '+w+' selesai</span><span>'+s+'</span></button><div class=dt>'+[0,1,2,3,4,5,6].map(i=>'<i class='+(i<v?'y':'x')+'></i>').join('')+'</div><div class=cb><button class=u>Kurangi 1</button><button class=z>Mulai dari 0</button></div>';
-  el.querySelector('.ct').style.setProperty('--progress',(v/7*100)+'%');el.querySelector('.ct').onclick=()=>{const t=Date.now();if(t-lock<1500||get(k,0)>=7)return;lock=t;set(k,get(k,0)+1);if(navigator.vibrate)navigator.vibrate(60);draw()};
+  el.querySelector('.ct').style.setProperty('--progress',(v/7*100)+'%');el.querySelector('.ct').dataset.complete=String(v>=7);el.querySelector('.ct').onclick=()=>{const t=Date.now();if(t-lock<1500||get(k,0)>=7)return;lock=t;set(k,get(k,0)+1);if(navigator.vibrate)navigator.vibrate(60);draw()};
   el.querySelector('.u').onclick=()=>{set(k,Math.max(0,get(k,0)-1));lock=0;draw()};
   let a=0;const z=el.querySelector('.z');z.onclick=()=>{if(!a){a=1;z.textContent='Ketuk lagi untuk reset';setTimeout(()=>{a=0;z.textContent='Mulai dari 0'},3000);return}set(k,0);lock=0;draw()}};
  draw()}
@@ -137,7 +153,7 @@ const emIcons={
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>'
 };
 function emIcon(n){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(emIcons[n]||emIcons.book)+'</svg>'}
-const emGroup={'Ringkasan salat':'mosque','Umrah':'kaaba','Ihram':'star','Masjidil Haram':'mosque','Tawaf':'circle','Sa’i':'walk','Tahallul':'star','Madinah':'mosque','Doa perjalanan':'travel','Salat':'mosque','Setelah salat':'book','Amalan sunah':'star','Doa harian':'heart','Doa pilihan':'heart','Catatan':'note'};
+const emGroup={'Umrah praktis':'kaaba','Ringkasan salat':'mosque','Umrah':'kaaba','Ihram':'star','Masjidil Haram':'mosque','Tawaf':'circle','Sa’i':'walk','Tahallul':'star','Madinah':'mosque','Doa perjalanan':'travel','Salat':'mosque','Setelah salat':'book','Amalan sunah':'star','Doa harian':'heart','Doa pilihan':'heart','Catatan':'note'};
 const originalList=list;
 list=function(q){
  const tmpl=document.createElement('template');tmpl.innerHTML=originalList(q);
@@ -171,7 +187,7 @@ show=function(i,push){
   wrap.after(quick);
   const label=document.createElement('div');label.className='section-title';label.innerHTML='<h2 id="emListTitle">Daftar panduan</h2><small>'+P.length+' topik</small>'; $('ls').before(label);
   q.addEventListener('input',()=>{const searching=!!q.value.trim();quick.hidden=searching;label.querySelector('h2').textContent=searching?'Hasil pencarian':'Daftar panduan';label.querySelector('small').textContent=searching?$('ls').querySelectorAll('.it').length+' hasil':P.length+' topik'});
-  const footer=document.createElement('footer');footer.className='site-footer';footer.textContent='Panduan Umrah · Teman ibadah Anda';m.append(footer);
+  const footer=document.createElement('footer');footer.className='site-footer';footer.textContent='Panduan Ibadah · Teman ibadah Anda';m.append(footer);
  }else{
   const k=document.createElement('div');k.className='detail-kicker';k.innerHTML='<span class="group-icon">'+emIcon(emGroup[P[i].g])+'</span><span>'+P[i].g+'</span>';m.prepend(k);
  }
@@ -180,7 +196,7 @@ show=function(i,push){
 
 // Navigation by module; all 36 original topics remain searchable.
 const modules=[
- {id:'umrah',title:'Panduan Umrah',short:'Umrah',desc:'Ihram, tawaf, sa’i, dan tahallul',icon:'kaaba',groups:['Umrah','Ihram','Masjidil Haram','Tawaf','Sa’i','Tahallul','Madinah']},
+ {id:'umrah',title:'Panduan Umrah',short:'Umrah',desc:'Ihram, tawaf, sa’i, dan tahallul',icon:'kaaba',groups:['Umrah praktis','Umrah','Ihram','Masjidil Haram','Tawaf','Sa’i','Tahallul','Madinah']},
  {id:'salat',title:'Panduan Salat',short:'Salat',desc:'Niat, jamak, qasar, dan salat sunah',icon:'mosque',groups:['Ringkasan salat','Salat']},
  {id:'doa',title:'Kumpulan Doa',short:'Doa',desc:'Doa perjalanan, harian, dan pilihan',icon:'heart',groups:['Doa perjalanan','Doa harian','Doa pilihan']},
  {id:'zikir',title:'Zikir & Wirid',short:'Zikir & Wirid',desc:'Zikir dan doa setelah salat',icon:'book',groups:['Setelah salat']},
@@ -250,6 +266,94 @@ onpopstate=e=>{const state=e.state||{i:-1};activeModule=modules.find(m=>m.id===s
 const dailyBaseList=list;
 list=function(q){const t=document.createElement('template');t.innerHTML=dailyBaseList(q);const first=Array.from(t.content.querySelectorAll('.group-card')).find(x=>x.querySelector('.gh')?.textContent.includes('Ringkasan salat'));if(first)t.content.prepend(first);return t.innerHTML};
 $('m').addEventListener('click',e=>{const b=e.target.closest('[data-daily]');if(!b)return;const key=b.dataset.daily,open=b.getAttribute('aria-pressed')!=='true';$('m').querySelectorAll('details.daily-'+key).forEach(d=>d.open=open);b.setAttribute('aria-pressed',String(open));b.textContent=(open?'Sembunyikan':'Tampilkan')+' semua '+(key==='ar'?'Arab':'arti')});
+
+
+// V4: original topics and storage kept; corrections and new journey modules below.
+const jstart=P.length;
+const tawafMap='<figure class="j-map"><svg viewBox="0 0 340 275" role="img" aria-label="Skema tawaf berlawanan arah jarum jam, mulai dan berakhir di Hajar Aswad, melewati luar Hijir Ismail"><defs><marker id="jarr" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#0d8964"/></marker></defs><rect x="112" y="93" width="116" height="98" rx="4" fill="#21352d"/><path d="M112 94A58 40 0 0 1 228 94" fill="none" stroke="#c19a50" stroke-width="7"/><text x="170" y="147" fill="white" font-size="15" text-anchor="middle" font-weight="700">KA’BAH</text><text x="170" y="78" fill="currentColor" font-size="11" text-anchor="middle">Hijir Ismail</text><path d="M253 211L253 40L87 40L87 211L253 211" fill="none" stroke="#0d8964" stroke-width="3" stroke-dasharray="6 4"/><path d="M253 175V95M210 40H125M87 90V170M125 211H210" stroke="#0d8964" stroke-width="2.5" marker-end="url(#jarr)" fill="none"/><circle cx="228" cy="191" r="6" fill="#e6ba64" stroke="#fff" stroke-width="2"/><path d="M232 195L264 235" stroke="currentColor" stroke-width="1"/><text x="263" y="248" font-size="11" fill="currentColor" text-anchor="middle" font-weight="700">Hajar Aswad</text><text x="263" y="262" font-size="10" fill="currentColor" text-anchor="middle">Mulai / selesai</text><circle cx="112" cy="191" r="4" fill="#c19a50"/><path d="M109 195L76 235" stroke="currentColor" stroke-width="1"/><text x="72" y="248" font-size="11" fill="currentColor" text-anchor="middle">Rukun Yamani</text><circle cx="282" cy="124" r="7" stroke="#c19a50" stroke-width="2" fill="none"/><text x="296" y="108" fill="currentColor" font-size="9" text-anchor="middle">Maqam</text><text x="296" y="118" fill="currentColor" font-size="9" text-anchor="middle">Ibrahim</text><text x="170" y="21" fill="currentColor" font-size="12" text-anchor="middle" font-weight="650">Arah tawaf ↺</text></svg><figcaption>Skema relatif, bukan peta navigasi atau skala bangunan. Ikuti jalur petugas; jangan masuk Hijir Ismail saat tawaf.</figcaption></figure>';
+const saiMap='<figure class="j-map"><svg viewBox="0 0 320 258" role="img" aria-label="Sa’i tujuh perjalanan dimulai di Shafa, berakhir di Marwah"><rect x="127" y="36" width="66" height="193" rx="8" fill="#0d8964" opacity=".14"/><rect x="12" y="4" width="82" height="25" rx="7" fill="#087759"/><rect x="226" y="4" width="82" height="25" rx="7" fill="#087759"/><text x="53" y="21" text-anchor="middle" font-size="12" fill="white">Shafa</text><text x="267" y="21" text-anchor="middle" font-size="12" fill="white">Marwah</text>'+Array.from({length:7},(_,i)=>{const y=48+i*27,odd=i%2===0;return '<path d="M53 '+y+'H267" stroke="#0d8964" stroke-width="1.8" fill="none"/><path d="'+(odd?'M260 '+(y-5)+'L267 '+y+'L260 '+(y+5):'M60 '+(y-5)+'L53 '+y+'L60 '+(y+5))+'" stroke="#0d8964" stroke-width="2" fill="none"/><circle cx="160" cy="'+y+'" r="10" fill="#087759"/><text x="160" y="'+(y+4)+'" text-anchor="middle" fill="white" font-size="11">'+(i+1)+'</text>'}).join('')+'<text x="160" y="249" font-size="10" fill="currentColor" text-anchor="middle">Area lampu hijau (skema)</text></svg><figcaption>1 = Shafa → Marwah; 2 = Marwah → Shafa. Perjalanan ke-7 selesai di Marwah.</figcaption></figure>';
+const jfaq=[
+ ['Haid sebelum tawaf','Tetap berniat ihram dari miqat jika hendak umrah. Boleh berdoa dan berzikir; tunda tawaf sampai suci dan mandi wajib. Tetap jaga larangan ihram. Bila jadwal pulang dekat, segera hubungi pembimbing untuk solusi sesuai keadaan.'],
+ ['Haid setelah tawaf yang sah','Sa’i tidak mensyaratkan suci dari hadas. Bila tawaf telah selesai dengan sah, sa’i dan tahallul umumnya dapat dilanjutkan; ikuti arahan pembimbing.'],
+ ['Wudu batal saat tawaf','Hentikan tawaf dengan aman, catat putaran terakhir yang benar-benar selesai, lalu berwudu. Tanyakan pembimbing cara melanjutkan karena rincian fikih berbeda. Jangan mengandalkan counter sebagai penetapan sahnya tawaf.'],
+ ['Ikamah saat tawaf atau sa’i','Ikuti salat berjemaah sesuai arahan petugas. Catat posisi dan hitungan yang telah selesai. Tanyakan cara melanjutkan jika ragu.'],
+ ['Ragu jumlah putaran','Gunakan jumlah yang yakin telah selesai, biasanya angka yang lebih sedikit. Jangan menambah hitungan sebelum kembali ke titik awal tawaf atau sampai di ujung perjalanan sa’i.'],
+ ['Terlewat miqat atau melanggar ihram','Jangan mengambil keputusan dam sendiri. Segera hubungi mutawif untuk menjelaskan kondisi, termasuk sengaja atau tidak, dan ikuti bimbingannya.'],
+ ['Terlalu ramai di dekat Ka’bah','Tidak perlu berebut menyentuh Hajar Aswad atau Rukun Yamani. Jaga arus jemaah. Ikuti petugas, tawaf di jalur yang lapang, dan jangan berhenti di tengah jalur hanya untuk membaca HP.'],
+ ['Sakit atau tidak sanggup melanjutkan','Menepi ke lokasi aman, hubungi pembimbing dan petugas medis bila perlu. Jangan memaksakan diri. Tanyakan hukum penyelesaian manasik sesuai keadaan.'],
+ ['Terpisah dari rombongan','Tetap tenang, menuju titik temu yang sudah disepakati jika aman, hubungi mutawif atau petugas resmi. Simpan kartu hotel dan identitas fisik, jangan hanya mengandalkan HP.']
+];
+const jcheck=['Paspor, visa, tiket dan dokumen perjalanan','Konfirmasi izin/jadwal umrah dengan travel atau Nusuk','Kartu identitas rombongan, alamat hotel dan nomor mutawif','Pakaian ihram, sabuk dan pakaian yang sesuai','Sandal nyaman dan kantong sandal','Obat pribadi sesuai anjuran dokter','Ponsel, charger, power bank sesuai aturan maskapai','Air minum, masker dan perlengkapan kebersihan tanpa pewangi saat ihram','Unduh panduan, uji mode pesawat dan simpan kontak penting','Sepakati titik temu dengan pasangan/rombongan'];
+const jfields=[['hotelM','Hotel Makkah'],['addrM','Alamat / titik temu Makkah'],['hotelD','Hotel Madinah'],['addrD','Alamat / titik temu Madinah'],['guide','Nama mutawif / pembimbing'],['phone','Nomor mutawif (format internasional)'],['partner','Nomor pasangan / rombongan'],['extra','Catatan lain']];
+const jrefs='<p class="n j-links">Referensi umum: <a href="https://www.nusuk.sa/en/umrah/" target="_blank" rel="noopener">Nusuk – Umrah journey</a>, <a href="https://alharamain.gov.sa/public/?page=umrah-description-en" target="_blank" rel="noopener">Panduan manasik Alharamain</a>, dan <a href="https://haji.go.id/berita/kemenhaj-rilis-buku-paket-bimbingan-manasik-haji-dan-umrah-2026-1770184158036" target="_blank" rel="noopener">Kementerian Haji dan Umrah RI – paket manasik 2026</a>. Tautan membutuhkan internet; isi ringkas tersedia offline. Bukan fatwa atau pengganti pembimbing.</p>';
+// Clarify divergent practice in original tawaf topic, without changing the original Quran or supplications.
+P[6].b=P[6].b.replace('Di Rukun Yamani, usap bila mudah. Bila tidak, cukup angkat tangan','Di Rukun Yamani, usap bila mudah. Bila tidak, lanjutkan tawaf tanpa memaksakan diri. Panduan Saudi tidak menganjurkan isyarat di sudut ini; ikuti arahan pembimbing bila berbeda.');
+P[13].b=P[13].b.replace('Potong rambut kepala minimal 3 helai','Menurut mazhab Syafi‘i, minimal 3 helai rambut. Untuk kehati-hatian, laki-laki mencukur atau meratakan potongan rambut kepala dan perempuan memotong ujung rambut sekitar 1–2 cm sesuai bimbingan.');
+P.push({g:'Umrah praktis',t:'Mulai Umrah – panduan langkah demi langkah',b:'<p class=n>Alur umrah, progres, bacaan, hitungan tawaf dan sa’i, tahallul.</p><div id="journey" class="journey-shell"></div>'},
+ {g:'Umrah praktis',t:'Bagaimana jika? – kondisi khusus',b:'<p class=n>Panduan praktis saat terjadi kendala. Hubungi pembimbing jika kondisi tidak sesuai panduan umum.</p>'+jfaq.map(([q,a])=>'<details class="j-faq"><summary>'+q+'</summary><p>'+a+'</p></details>').join('')+jrefs},
+ {g:'Umrah praktis',t:'Checklist persiapan keberangkatan',b:'<p class=n>Centang sebelum berangkat. Tersimpan di perangkat ini.</p><div id="jcheck"></div>'},
+ {g:'Umrah praktis',t:'Hotel dan kontak rombongan',b:'<p class=n>Simpan alamat, titik temu dan kontak penting. Data hanya disimpan di browser ini, tidak dikirim ke server. Jangan simpan data paspor atau informasi sensitif di sini.</p><div id="jcontacts" class="j-form"></div>'},
+ {g:'Umrah praktis',t:'Peta skematis tawaf dan sa’i',b:tawafMap+saiMap+jrefs});
+const jstages=[
+ ['Persiapan ihram','Persiapan sebelum miqat',[2,1]],
+ ['Miqat & niat','Niat di miqat, larangan mulai berlaku',[3]],
+ ['Talbiyah','Sejak niat hingga sebelum tawaf',[4]],
+ ['Masuk Masjidil Haram','Doa dan adab masuk masjid',[5]],
+ ['Tawaf','7 putaran, mulai dan selesai di Hajar Aswad',[6,7,8]],
+ ['Salat sunah & Zamzam','Sesudah tawaf; jangan menghalangi jalur',[9]],
+ ['Sa’i','7 perjalanan, berakhir di Marwah',[10,11,12]],
+ ['Tahallul','Potong atau cukur rambut setelah sa’i',[13]]
+];
+let jWake=null,jWantWake=false,jEpoch=0;
+async function jRelease(){jWantWake=false;jEpoch++;const lock=jWake;jWake=null;if(lock)try{await lock.release()}catch(e){}}
+async function jRequest(){if(!jWantWake||document.hidden||cur!==jstart||!navigator.wakeLock)return;const token=++jEpoch;try{const lock=await navigator.wakeLock.request('screen');if(token!==jEpoch||!jWantWake||cur!==jstart){await lock.release();return}jWake=lock;lock.addEventListener('release',()=>{if(jWake===lock)jWake=null;jWakeLabel()});}catch(e){jWantWake=false;}jWakeLabel()}
+function jWakeLabel(){const b=$('jwake');if(b){b.textContent=jWake&&!jWake.released?'Matikan layar aktif':jWantWake?'Aktifkan kembali':'Jaga layar menyala';b.setAttribute('aria-pressed',String(!!jWake&&!jWake.released))}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&jWantWake&&!jWake)jRequest()});
+function jDone(){const a=get('journey.done',[]);return Array.isArray(a)?[...new Set(a.filter(x=>Number.isInteger(x)&&x>=0&&x<8))]:[]}
+function jCurrent(){const n=get('journey.step',0);return Number.isInteger(n)?Math.max(0,Math.min(7,n)):0}
+function jReading(root){root.querySelectorAll('.d').forEach(d=>{for(const [klass,label,key] of [['ar','Arab','ar'],['at','Artinya','at']]){const nodes=Array.from(d.querySelectorAll(':scope > .'+klass));if(!nodes.length)continue;const det=document.createElement('details');det.className='daily-'+key;const sum=document.createElement('summary');sum.textContent=label;det.append(sum);nodes[0].before(det);nodes.forEach(n=>det.append(n));}d.classList.add('daily-row');const lat=d.querySelector(':scope > .lt');if(lat){lat.classList.add('daily-latin');d.prepend(lat)}})}
+function jRender(focus){
+ const root=$('journey');if(!root)return;
+ const stage=jCurrent(),done=jDone(),s=jstages[stage],pct=Math.round(done.length/8*100);
+ root.innerHTML='<div class="j-banner"><small>UMRAH JOURNEY · V4</small><h3>'+(done.length===8?'Seluruh tahapan ditandai selesai':'Perjalanan ibadah Anda')+'</h3><p style="font-size:13px;color:#e2f3e9">Progres pribadi; bukan penetapan sahnya ibadah.</p><div class="j-progress"><span>'+done.length+' dari 8 tahapan</span><strong>'+pct+'%</strong></div><div class="j-bar"><span style="width:'+pct+'%"></span></div></div><details '+(focus?'':'open')+' class="j-faq"><summary>Daftar 8 tahapan</summary><div class="j-steps">'+jstages.map((x,i)=>'<button type="button" class="j-step '+(done.includes(i)?'done':'')+'" '+(i===stage?'aria-current="step"':'')+' data-jstage="'+i+'"><span class="j-num">'+(done.includes(i)?'✓':(i+1))+'</span><span><strong>'+x[0]+'</strong><small>'+x[1]+'</small></span><span class="j-chev">›</span></button>').join('')+'</div></details><div class="j-stage" id="jstage"><h3>Tahap '+(stage+1)+' · '+s[0]+'</h3><p class=n>'+s[1]+'</p><div class="daily-controls"><button type="button" data-daily="ar" aria-pressed="false">Tampilkan semua Arab</button><button type="button" data-daily="at" aria-pressed="false">Tampilkan semua arti</button></div><div id="jreading"></div><div class="j-action"><button type="button" data-jprev '+(stage===0?'disabled':'')+'>‹ Sebelumnya</button><button type="button" class="j-primary" data-jcomplete>'+(done.includes(stage)?'Batalkan tanda selesai':'Tandai selesai')+'</button><button type="button" data-jnext '+(stage===7?'disabled':'')+'>Lanjut ›</button></div><div class="j-tip">Tandai selesai hanya setelah benar-benar melakukan tahapan. Tidak semua bagian dalam daftar adalah rukun atau wajib.</div><div class="j-action"><button class="it" data-i="'+(jstart+1)+'">Kondisi khusus ›</button><button class="it" data-i="'+(jstart+3)+'">Kontak rombongan ›</button></div><button type="button" class="j-reset" data-jreset>Mulai ulang progres dan kedua counter</button></div>';
+ const read=$('jreading');
+ if(stage===4||stage===6){
+   const key=stage===4?'tawaf':'sai';
+   read.innerHTML='<div class="j-wake"><span>Layar aktif opsional, jika didukung browser. Hemat baterai bila tidak perlu.</span><button id="jwake" class="j-control" type="button">Jaga layar menyala</button></div><div data-c="'+key+'"></div><p class=n>Ketuk hanya setelah selesai satu '+(stage===4?'putaran dan kembali sejajar Hajar Aswad.':'perjalanan sampai di Shafa atau Marwah.')+'</p>'+(stage===4?tawafMap:saiMap);
+ }
+ for(const i of s[2]){
+  const section=document.createElement('section');section.innerHTML='<h3>'+P[i].t+'</h3>'+P[i].b;
+  section.querySelectorAll('[data-c]').forEach(x=>x.remove());read.append(section);
+ }
+ jReading(read);read.querySelectorAll('[data-c]').forEach(counter);jWakeLabel();
+ if(focus)$('jstage').scrollIntoView({block:'start',behavior:'instant'});
+}
+const jPriorShow=show;
+show=function(i,push){
+ if(i!==jstart)jRelease();
+ jPriorShow(i,push);
+ if(i<0&&(!activeModule||activeModule.id==='umrah')){
+   const launch=document.createElement('button');launch.id='journeyLaunch';launch.type='button';launch.className='it journey-launch';launch.dataset.i=jstart;
+   launch.innerHTML=emIcon('kaaba')+'<span><strong>'+(jDone().length||jCurrent()>0?'Lanjutkan Umrah':'Mulai Umrah')+'</strong><small>8 tahapan · panduan, bacaan dan counter · '+jDone().length+'/8</small></span><span class="j-arrow">›</span>';
+   const q=$('q');q.parentElement.after(launch);q.addEventListener('input',()=>{launch.hidden=!!q.value.trim()});
+ }
+ if(i===jstart){$('nv').hidden=true;jRender(false);}
+ if(i===jstart+2){const root=$('jcheck'),v=get('journey.checklist',[]);root.innerHTML=jcheck.map((t,k)=>'<label class="j-check"><input type="checkbox" data-jcheck="'+k+'" '+(Array.isArray(v)&&v.includes(k)?'checked':'')+'><span>'+t+'</span></label>').join('');}
+ if(i===jstart+3){const root=$('jcontacts'),v=get('journey.contacts',{})||{};jfields.forEach(([k,t])=>{const l=document.createElement('label');l.htmlFor='jc-'+k;l.textContent=t;const el=document.createElement(k==='extra'?'textarea':'input');el.id='jc-'+k;el.dataset.jcontact=k;el.value=typeof v[k]==='string'?v[k]:'';if(k==='phone'||k==='partner'){el.type='tel';el.autocomplete='off'}root.append(l,el);});const tip=document.createElement('p');tip.className='n';tip.textContent='Nomor telepon memerlukan jaringan seluler untuk menelepon. Simpan salinan fisik alamat hotel.';root.append(tip);}
+};
+$('m').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||cur!==jstart)return;
+ const stage=jCurrent(),done=jDone();
+ if(b.hasAttribute('data-jstage')){set('journey.step',+b.dataset.jstage);jRelease();jRender(true)}
+ else if(b.hasAttribute('data-jprev')||b.hasAttribute('data-jnext')){const n=stage+(b.hasAttribute('data-jprev')?-1:1);if(n>=0&&n<8){set('journey.step',n);jRelease();jRender(true)}}
+ else if(b.hasAttribute('data-jcomplete')){if(!done.includes(stage)&&((stage===4&&get('tawaf',0)!==7)||(stage===6&&get('sai',0)!==7))){if(!confirm('Counter belum menunjukkan 7. Hanya tandai selesai jika Anda yakin telah menuntaskan tahapan secara sah. Lanjut?'))return}set('journey.done',done.includes(stage)?done.filter(x=>x!==stage):[...done,stage]);jRender(true)}
+ else if(b.hasAttribute('data-jreset')){if(confirm('Reset semua tanda selesai serta hitungan tawaf dan sa’i ke 0? Catatan dan kontak tidak dihapus.')){set('journey.done',[]);set('journey.step',0);set('tawaf',0);set('sai',0);jRelease();jRender(true)}}
+ else if(b.id==='jwake'){if(!navigator.wakeLock){alert('Browser ini tidak mendukung fitur layar aktif. Gunakan pengaturan layar HP bila diperlukan.');return}if(jWantWake){jRelease();jWakeLabel()}else{jWantWake=true;jRequest()}}
+});
+$('m').addEventListener('change',e=>{if(e.target.matches('[data-jcheck]')){const ids=Array.from($('jcheck').querySelectorAll('input:checked')).map(x=>+x.dataset.jcheck);set('journey.checklist',ids)}});
+$('m').addEventListener('input',e=>{if(e.target.matches('[data-jcontact]')){const o=get('journey.contacts',{})||{};o[e.target.dataset.jcontact]=e.target.value;set('journey.contacts',o)}});
+const jList=list;
+list=function(q){const t=document.createElement('template');t.innerHTML=jList(q);const card=Array.from(t.content.querySelectorAll('.group-card')).find(x=>x.querySelector('.gh')?.textContent.includes('Umrah praktis'));if(card)t.content.prepend(card);return t.innerHTML};
 
 size(0);let dk=false;try{dk=matchMedia('(prefers-color-scheme:dark)').matches}catch(e){}theme(get('t',dk?'dark':'light'));
 try{history.replaceState({i:-1,cat:null},'')}catch(e){}show(-1);
