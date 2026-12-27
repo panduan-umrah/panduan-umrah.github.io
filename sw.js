@@ -1,6 +1,6 @@
 // Semua isi disimpan di HP saat pertama dibuka, lalu dibaca dari simpanan itu (offline).
 // Bila ada internet, salinan terbaru diambil diam-diam dan dipakai saat dibuka berikutnya.
-const CACHE = 'umrah-v3';
+const CACHE = 'umrah-v5';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
